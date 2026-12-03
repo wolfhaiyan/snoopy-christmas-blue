@@ -7,3 +7,9 @@
 #ui-layer .hint-text{color:#a4bbdd99}
 #winter-nav button{background:#20375acc;color:#deedff;border-color:#9ebfe699}
 #winter-nav button:hover{background:#355b89}
+
+/* The online editor operates only in the visitor's current page session. */
+#editor input[type=file]{position:static;width:100%;height:auto;opacity:1;pointer-events:auto;font:inherit;padding:8px 0}
+#editor input,#editor textarea{font-size:16px}
+#winter-ui button:disabled{opacity:.55;cursor:wait}
+#winter-session-status{position:fixed;bottom:82px;left:50%;transform:translateX(-50%);z-index:91;width:min(90%,640px);text-align:center;color:#d9e8ff;font:14px/1.6 'Microsoft YaHei',sans-serif;pointer-events:none;text-shadow:0 1px 6px #10162e}
